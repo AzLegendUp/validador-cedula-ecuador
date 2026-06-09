@@ -96,7 +96,6 @@ Tercer dígito: 2
 
 ## Captura de pantalla
 
-Puedes agregar aquí una imagen del proyecto funcionando:
 
 <p align="center">
   <img width="700" alt="Captura del sistema" src="https://github.com/user-attachments/assets/320278c1-152d-401f-b35e-d9846a174a96" />
@@ -130,6 +129,4 @@ Este sistema valida una cédula ecuatoriana de forma matemática mediante el alg
 
 Para comprobar la existencia oficial de una cédula, sería necesario consultar una fuente autorizada del Estado ecuatoriano.
 
-## Estado del proyecto
 
-Proyecto académico finalizado para demostrar el uso de HTML, CSS y JavaScript en la validación de datos.
