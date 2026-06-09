@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validador de Cédula Ecuatoriana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <section class="card">
+      <h1>Validador de Cédula Ecuatoriana</h1>
+      <p class="descripcion">
+        Este sistema permite validar matemáticamente una cédula ecuatoriana
+        mediante el algoritmo de módulo 10.
+      </p>
+
+      <div class="form-group">
+        <label for="cedula">Ingrese la cédula:</label>
+        <input 
+          type="text" 
+          id="cedula" 
+          maxlength="10" 
+          placeholder="Ejemplo: 1710034065"
+        >
+      </div>
+
+      <div class="botones">
+        <button onclick="validarCedula()">Validar</button>
+        <button class="btn-secundario" onclick="limpiarFormulario()">Limpiar</button>
+      </div>
+
+      <div id="resultado" class="resultado oculto"></div>
+    </section>
+
+    <section class="card">
+      <h2>Detalle de validación</h2>
+      <div id="detalle" class="detalle">
+        <p>Ingrese una cédula para ver el proceso de validación.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Reporte</h2>
+
+      <div class="reporte">
+        <div>
+          <h3 id="totalValidaciones">0</h3>
+          <p>Total</p>
+        </div>
+
+        <div>
+          <h3 id="totalValidas">0</h3>
+          <p>Válidas</p>
+        </div>
+
+        <div>
+          <h3 id="totalInvalidas">0</h3>
+          <p>Inválidas</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="historial-header">
+        <h2>Historial de validaciones</h2>
+        <button class="btn-peligro" onclick="borrarHistorial()">Borrar historial</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Cédula</th>
+            <th>Resultado</th>
+            <th>Fecha</th>
+          </tr>
+        </thead>
+        <tbody id="tablaHistorial">
+          <tr>
+            <td colspan="3">No hay validaciones registradas.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+ 
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
