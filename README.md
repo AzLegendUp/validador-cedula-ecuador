@@ -7,19 +7,28 @@ El sistema verifica que la cédula ingresada tenga el formato correcto, valide e
 ## Características del proyecto
 
 * Validación de cédula ecuatoriana de 10 dígitos.
+
 * Verificación del código de provincia.
+
 * Validación del tercer dígito para persona natural.
+
 * Aplicación del algoritmo módulo 10.
+
 * Visualización del resultado de la validación.
+
 * Muestra del detalle básico de la cédula:
 
   * Cédula ingresada.
   * Provincia.
   * Tercer dígito.
   * Último dígito.
+
 * Historial de validaciones.
+
 * Reporte de cédulas válidas e inválidas.
+
 * Almacenamiento local usando `localStorage`.
+
 * Interfaz responsive adaptable a computadoras y dispositivos móviles.
 
 ## Tecnologías utilizadas
@@ -89,10 +98,9 @@ Tercer dígito: 2
 
 Puedes agregar aquí una imagen del proyecto funcionando:
 
-```md
-<img width="1919" height="978" alt="image" src="https://github.com/user-attachments/assets/320278c1-152d-401f-b35e-d9846a174a96" />
-
-```
+<p align="center">
+  <img width="700" alt="Captura del sistema" src="https://github.com/user-attachments/assets/320278c1-152d-401f-b35e-d9846a174a96" />
+</p>
 
 ## Cómo ejecutar el proyecto
 
