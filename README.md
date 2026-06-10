@@ -123,10 +123,5 @@ No es necesario instalar dependencias, ya que el proyecto funciona directamente 
 
 **David Freddy Coello Cherrez**
 
-## Nota importante
-
-Este sistema valida una cédula ecuatoriana de forma matemática mediante el algoritmo correspondiente. Sin embargo, esta validación no garantiza que la cédula exista oficialmente o que pertenezca a una persona real.
-
-Para comprobar la existencia oficial de una cédula, sería necesario consultar una fuente autorizada del Estado ecuatoriano.
 
 
